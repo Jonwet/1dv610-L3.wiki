@@ -19,5 +19,4 @@ There are a lot of turn-based games out there and currently my app is not a good
 * Game ends with player defeat
 * Restart game after completion
 * Attacks can miss
-* Units can be defeated
 * Defending reduces damage taken
