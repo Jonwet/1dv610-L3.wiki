@@ -23,8 +23,17 @@ The app will be tested manually by going through scenarios and checking if your 
 * Test Environment: Brave on windows 11
 
 ### Test Results:
-| Case  | Result | Notes |
-|-------|--------|-------|
-|TC1.1|PASS|Tests passed as expected|
-|TC1.2|PASS|Tests passed as expected|
-|TC1.1|PASS|Tests passed as expected|
+| Case  | Result |
+|-------|--------|
+|TC1.1|PASS|
+|TC1.2|PASS|
+|TC2.1|PASS|
+|TC2.2|PASS|
+|TC3.1|PASS|
+|TC3.2|PASS|
+|TC4.1|PASS|
+|TC5.1|PASS|
+|TC6.1|PASS|
+|TC7.1|PASS|
+|TC8.1|PASS|
+|TC9.1|PASS|
